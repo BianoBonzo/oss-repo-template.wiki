@@ -27,3 +27,7 @@ Ingenuity is a helicopter built by NASA that is the first powered aircraft to fl
 https://opensource.com/article/21/5/open-source-news
 
 ### Week of 3/21 - 3/25
+Github Copilot is a "machine learning-based programming assistant". Its main purpose is to assist developers by auto-recommending lines of code or functions. Controversy has arisen with how Github Copilot's machine learning process works, as it uses public code on Github to train. The primary concern is that many projects that Github Copilot use is covered by copyleft licenses. An argument can be made that the program is derivative of these copyleft-licensed code. The main argument is that Github is not committing copyright infringement if the code that Github Copilot is using is hosted on Github. 
+
+https://fossa.com/blog/analyzing-legal-implications-github-copilot/
+
