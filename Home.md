@@ -22,5 +22,8 @@ On December 15th, 2021, TikTok launched a test of their new live-streaming servi
 Source: https://fossa.com/blog/does-tiktok-live-studio-violate-the-gpl-v2/
 
 ### Week of 3/14 -  3/18
+Ingenuity is a helicopter built by NASA that is the first powered aircraft to fly to Mars. The CEO of Github, Nat Friedman, stated that over 12,000 contributors worked on Ingenuity's code. In celebration, he worked with JPL to place a newly made "Mars 2020 Helicopter Mission Badge" on the Github profiles of every contributor to Ingenuity. 
+
+https://opensource.com/article/21/5/open-source-news
 
 ### Week of 3/21 - 3/25
