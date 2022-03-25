@@ -15,3 +15,12 @@ I learned of a popular open source project that is recommended for newcomers to 
 Skolplattform is a school app that was commissioned in 2013 that is meant to assist parents, teachers, and students in Stockholm, Sweden. Functionalities of the app include taking attendance and recording grades. It's used by over 600 preschools and 177 schools. However, parents and teachers have complained that the service provided by the app is horrible, with a 1.2 star rating. According to their comments, the app barely works and its way too complicated to use. One parent, Christian Landgren, decided to make a better, open source version of the app. As the CEO of Iteam, he began working on his own open source app around the end of November 2020 by first requesting for Skolplattform's API documents. Along with a team of other small developers, the final result was an app called Öppna Skolplattformen, meaning "Open School Platform". The app was released on February 12, 2021 on Github. 
 
 To read more about this: please use this link: https://www.wired.com/story/sweden-stockholm-school-app-open-source/
+
+### Week of 3/7 -  3/11
+On December 15th, 2021, TikTok launched a test of their new live-streaming service, TikTok Live Studio. They wanted it to compete with the biggest live streaming platform, Twitch. Although it was only available to a few thousand users, members of the open source community found a problem with its licensing. They discovered that TikTok Live Studio was based on OBS Studio, which uses a GPL v2 license. However, the service itself was not GPL-v2 compliant. Notice of the issue became viral when a Twitter user named Naaackers tweeted that TikTok Live Studio was essentially a fork of OBS Studio on December 16th. 
+
+Source: https://fossa.com/blog/does-tiktok-live-studio-violate-the-gpl-v2/
+
+### Week of 3/14 -  3/18
+
+### Week of 3/21 - 3/25
