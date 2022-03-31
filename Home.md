@@ -31,3 +31,6 @@ Github Copilot is a "machine learning-based programming assistant". Its main pur
 
 https://fossa.com/blog/analyzing-legal-implications-github-copilot/
 
+### Week of 3/21 - 3/25 (Lab 9: Module 10)
+
+Richard Stallman returned to the Free Software Foundation after resigning in 2019. Since he was the lead of both the FSF and the GNU Project, his departure from the organization has made the FSF solidify their relationship with the GNU leadership. The world of open-source has divisive opinions of his return, especially as part of the board of directors once again. Due to the controversy around his departure, many in the open source community believe that he has been slowly alienating people from the free software world, as he has not made any contributions in over a decade. It's highly plausible that the rest of the board of directors will isolate Stallman from making any major decisions or contributions to free software. Over 48 companies and organizations were included in the anti-Stallman letter of his return. Many higher ups in the GCC and the FSF have brushed past his accomplishments in the 80s. 
