@@ -26,13 +26,24 @@ Ingenuity is a helicopter built by NASA that is the first powered aircraft to fl
 
 https://opensource.com/article/21/5/open-source-news
 
-### Week of 3/21 - 3/25
-Github Copilot is a "machine learning-based programming assistant". Its main purpose is to assist developers by auto-recommending lines of code or functions. Controversy has arisen with how Github Copilot's machine learning process works, as it uses public code on Github to train. The primary concern is that many projects that Github Copilot use is covered by copyleft licenses. An argument can be made that the program is derivative of these copyleft-licensed code. The main argument is that Github is not committing copyright infringement if the code that Github Copilot is using is hosted on Github. 
-
-https://fossa.com/blog/analyzing-legal-implications-github-copilot/
-
 ### Week of 3/21 - 3/25 (Lab 9: Module 10)
 
 Marak Squires purposefully corrupted the open source libraries ````faker.js```` and ````colors.js````. These libraries are downloaded millions of times weekly, and many apps and websites rely on open source components like these. The commits Squires made isn't justified, as it essentially renders millions of projects that rely on these libraries useless, spewing gibberish letters and symbols relating to Aaron Swartz. This incident could cause other open source developers that have developed commonly used libraries to realize how much power they have in their fingertips. If the commits were less destructive, other open source contributors could have paid attention to Squires's message. His statement of no longer wanting to do free work will call into question the monetary benefits of making these open source components when they are relied upon by so many. Github could use this incident as an incentive to create stricter policies about changing your code. 
 
 https://www.theverge.com/2022/1/9/22874949/developer-corrupts-open-source-libraries-projects-affected
+
+### Week of 3/28 - 4/1
+I created the `GETTING_STARTED.md`, which lays out the steps you need to do before you can start making contributions to the project. This includes setting up a Fitbit account and registering our Fitbit Dashboard as a web app. I finalized the GETTING_STARTED.md after the initialization of the project was changed to be set up with Docker Desktop. 
+
+### Week of 4/4 - 4/8
+I added a line to the `requirements.txt` that downloads the proper werkzeug package needed for the project to be run properly in Docker Desktop. I learned from our project lead, Liam, and implemented a line chart widget into the widget modal. I also added more components to the widget modal that allowed the user to choose which type of chart they want and the specific data type they want to see displayed in the charts. I added a date range chooser that allowed the user to choose a specific time range from their Fitbit data. Finally, I added a scatter plot widget to the widget modal. 
+
+### Week of 4/11 - 4/15
+I added a radar chart widget to the widget modal. I also added an input field for the user to name their widget, as well as a Plotly card that displays the widget name after the widget has been formed. Furthermore, I implemented a gauge chart widget that is linked to the gauge chart, where the user can choose a goal number for their datatype, and that goal will be shown as a red line on the gauge chart. I added chart padding to fix the labels, since they were a little cutoff, of the gauge chart and radar chart. I also created the contributions guideline and added templates for pull requests and issues. 
+
+### Week of 4/18 - 4/22
+This week I'm mainly working on our final group presentation. Below is something I learned about open source: 
+
+Github Copilot is a "machine learning-based programming assistant". Its main purpose is to assist developers by auto-recommending lines of code or functions. Controversy has arisen with how Github Copilot's machine learning process works, as it uses public code on Github to train. The primary concern is that many projects that Github Copilot use is covered by copyleft licenses. An argument can be made that the program is derivative of these copyleft-licensed code. The main argument is that Github is not committing copyright infringement if the code that Github Copilot is using is hosted on Github. 
+
+https://fossa.com/blog/analyzing-legal-implications-github-copilot/
